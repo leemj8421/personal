@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>핵심 역량 - 이명진 포트폴리오</title>
+    <!-- 폰트 적용 (Pretendard) -->
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide 아이콘 -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Pretendard', 'sans-serif'], },
+                    colors: { brand: { 50: '#eff6ff', 100: '#dbeafe', 500: '#3b82f6', 600: '#2563eb', 700: '#1d4ed8', 900: '#1e3a8a', } }
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Pretendard', sans-serif; }
+        .glass-nav { background: rgba(255, 255, 255, 0.85); backdrop-filter: blur(10px); }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-brand-200 selection:text-brand-900 flex flex-col min-h-screen">
+
+    <!-- 네비게이션 바 -->
+    <nav class="fixed w-full z-50 glass-nav border-b border-slate-200 shadow-sm transition-all duration-300">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="index1.html" class="text-xl font-bold text-brand-700 tracking-tight">이명진 <span class="font-normal text-slate-500 text-sm ml-1">웹 프로필</span></a>
+                </div>
+                <!-- 데스크탑 메뉴 -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="competency.html" class="text-brand-600 font-medium transition-colors">핵심 역량</a>
+                    <a href="experience.html" class="text-slate-600 hover:text-brand-600 font-medium transition-colors">경력 및 프로젝트</a>
+                    <a href="education.html" class="text-slate-600 hover:text-brand-600 font-medium transition-colors">교육 및 자격</a>
+                    <a href="story.html" class="text-slate-600 hover:text-brand-600 font-medium transition-colors">나의 스토리</a>
+                </div>
+                <!-- 모바일 메뉴 버튼 -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-slate-500 hover:text-slate-700 focus:outline-none">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- 모바일 메뉴 패널 -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 shadow-lg">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="competency.html" class="block px-3 py-2 text-base font-medium text-brand-600 bg-slate-50 rounded-md">핵심 역량</a>
+                <a href="experience.html" class="block px-3 py-2 text-base font-medium text-slate-700 hover:text-brand-600 hover:bg-slate-50 rounded-md">경력 및 프로젝트</a>
+                <a href="education.html" class="block px-3 py-2 text-base font-medium text-slate-700 hover:text-brand-600 hover:bg-slate-50 rounded-md">교육 및 자격</a>
+                <a href="story.html" class="block px-3 py-2 text-base font-medium text-slate-700 hover:text-brand-600 hover:bg-slate-50 rounded-md">나의 스토리</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="flex-grow pt-24 pb-20">
+        <section id="competency" class="py-12">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl font-bold text-slate-900 mb-4 flex items-center justify-center">
+                        <i data-lucide="target" class="w-8 h-8 mr-3 text-brand-600"></i> 핵심 역량 및 전문성
+                    </h2>
+                    <p class="text-slate-600 text-lg">성공적인 디지털 전환과 업무 혁신을 이끄는 3가지 차별화된 경쟁력</p>
+                </div>
+
+                <!-- 핵심 역량 카드 3개 -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+                    <!-- 역량 1 -->
+                    <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100 hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+                        <div class="w-14 h-14 bg-brand-50 rounded-xl flex items-center justify-center mb-6 text-brand-600">
+                            <i data-lucide="git-merge" class="w-7 h-7"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-4">업무 프로세스 시스템화</h3>
+                        <p class="text-slate-600 leading-relaxed text-sm mb-4">
+                            현장의 흐름을 꿰뚫는 통찰력을 바탕으로, 복잡하게 얽힌 업무를 매뉴얼화하고 시스템화합니다. 
+                        </p>
+                        <ul class="text-sm text-slate-600 space-y-2 list-disc pl-4 marker:text-brand-400">
+                            <li>유사·반복 업무의 선제적 매뉴얼화</li>
+                            <li>작업 소요 시간 획기적 단축</li>
+                            <li>조직 전체의 업무 효율성 및 생산성 극대화</li>
+                        </ul>
+                    </div>
+
+                    <!-- 역량 2 -->
+                    <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100 hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+                        <div class="w-14 h-14 bg-brand-50 rounded-xl flex items-center justify-center mb-6 text-brand-600">
+                            <i data-lucide="users-2" class="w-7 h-7"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-4">리스크 관리 및 커뮤니케이션</h3>
+                        <p class="text-slate-600 leading-relaxed text-sm mb-4">
+                            대규모 웹사이트 통합 등 복잡한 이해관계가 얽힌 프로젝트를 성공적으로 이끈 탁월한 조율 역량을 보유하고 있습니다.
+                        </p>
+                        <ul class="text-sm text-slate-600 space-y-2 list-disc pl-4 marker:text-brand-400">
+                            <li>꼼꼼한 업무 히스토리 문서화</li>
+                            <li>체계적인 데이터 관리를 통한 리스크 사전 차단</li>
+                            <li>다부서 간의 투명하고 명확한 협업 주도</li>
+                        </ul>
+                    </div>
+
+                    <!-- 역량 3 -->
+                    <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100 hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+                        <div class="w-14 h-14 bg-brand-50 rounded-xl flex items-center justify-center mb-6 text-brand-600">
+                            <i data-lucide="bot" class="w-7 h-7"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-4">AI 기반 자동화 컨설팅</h3>
+                        <p class="text-slate-600 leading-relaxed text-sm mb-4">
+                            오랜 IT 실무 노하우에 최신 AI 기술을 결합하여, 조직의 실질적인 디지털 전환(DX)을 이끌어낼 준비된 전문가입니다.
+                        </p>
+                        <ul class="text-sm text-slate-600 space-y-2 list-disc pl-4 marker:text-brand-400">
+                            <li>실무진의 페인포인트(Pain-point) 발굴 및 해결</li>
+                            <li>프롬프트 엔지니어링을 활용한 반복 업무 제거</li>
+                            <li>실무자 중심의 자발적 AI 도입 및 안착 유도</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 보유 기술 및 활용 툴 태그 -->
+                <div class="bg-white rounded-2xl p-8 border border-slate-200">
+                    <h3 class="text-lg font-bold text-slate-900 mb-6 flex items-center">
+                        <i data-lucide="cpu" class="w-5 h-5 mr-2 text-slate-500"></i> 주요 기술 및 활용 도구
+                    </h3>
+                    <div class="space-y-6">
+                        <div>
+                            <h4 class="text-sm font-semibold text-slate-500 mb-3 uppercase tracking-wider">AI & Automation</h4>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-4 py-2 bg-brand-50 text-brand-700 rounded-full text-sm font-medium border border-brand-100">AI 에이전트 기획</span>
+                                <span class="px-4 py-2 bg-brand-50 text-brand-700 rounded-full text-sm font-medium border border-brand-100">프롬프트 엔지니어링</span>
+                                <span class="px-4 py-2 bg-brand-50 text-brand-700 rounded-full text-sm font-medium border border-brand-100">ChatGPT 활용</span>
+                                <span class="px-4 py-2 bg-brand-50 text-brand-700 rounded-full text-sm font-medium border border-brand-100">업무 자동화(RPA) 컨설팅</span>
+                            </div>
+                        </div>
+                        <div>
+                            <h4 class="text-sm font-semibold text-slate-500 mb-3 uppercase tracking-wider">IT & Project Management</h4>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-4 py-2 bg-slate-100 text-slate-700 rounded-full text-sm font-medium border border-slate-200">프로젝트 매니지먼트(PM)</span>
+                                <span class="px-4 py-2 bg-slate-100 text-slate-700 rounded-full text-sm font-medium border border-slate-200">웹 접근성 개선</span>
+                                <span class="px-4 py-2 bg-slate-100 text-slate-700 rounded-full text-sm font-medium border border-slate-200">UI/UX 최적화</span>
+                                <span class="px-4 py-2 bg-slate-100 text-slate-700 rounded-full text-sm font-medium border border-slate-200">CMS 기반 통합 구축</span>
+                                <span class="px-4 py-2 bg-slate-100 text-slate-700 rounded-full text-sm font-medium border border-slate-200">정보 아키텍처(IA) 설계</span>
+                            </div>
+                        </div>
+                        <div>
+                            <h4 class="text-sm font-semibold text-slate-500 mb-3 uppercase tracking-wider">Tools & Others</h4>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-4 py-2 bg-slate-800 text-white rounded-full text-sm font-medium">3D 프린팅 운용</span>
+                                <span class="px-4 py-2 bg-slate-800 text-white rounded-full text-sm font-medium">드론 촬영 및 운용</span>
+                                <span class="px-4 py-2 bg-slate-800 text-white rounded-full text-sm font-medium">문서 히스토리 관리</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-12 border-t border-slate-800 mt-auto">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center flex flex-col items-center">
+            <div class="w-12 h-12 bg-slate-800 rounded-full flex items-center justify-center mb-6">
+                <i data-lucide="sparkles" class="w-6 h-6 text-brand-500"></i>
+            </div>
+            <p class="text-lg text-slate-300 font-medium mb-2">현장의 비효율을 혁신하는 IT 시스템 전문가</p>
+            <p class="text-2xl font-bold text-white tracking-widest mb-8">이 명 진</p>
+            <div class="w-24 h-px bg-slate-700 mb-8"></div>
+            <p class="text-sm">© 2026 Lee Myungjin. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- 스크립트 -->
+    <script>
+        lucide.createIcons();
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const menuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const mobileLinks = mobileMenu.querySelectorAll('a');
+
+            menuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
